@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction](https://github.com/iverberk/larasearch/wiki/introduction)
 * Usage
 * Indexing
   * Test
