@@ -12,5 +12,5 @@ There is also a convenience function to use an Elasticsearch query directly:
 ```PHP
 $query['query']['match']['name'] = 'Raymundo';
 
-$husband = Husband::query($query)->getResults();
+$husband = Husband::searchQuery($query)->getResults();
 ```
