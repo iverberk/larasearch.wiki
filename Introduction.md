@@ -1,6 +1,3 @@
-Introduction
----
-
 Larasearch is a Laravel package that aims to seamlessly integrate Elasticsearch functionality with the Eloquent ORM.
 
 Features
