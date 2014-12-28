@@ -23,7 +23,8 @@ foreach($results as $result)
     $result['_source.wife.name']
 }
 ```
-- **Scoping**
+Scoping
+=======
 
 It is possible to specify which fields to search on:
 ```PHP
@@ -39,7 +40,8 @@ $results = Husband::search('query_string', [
 $name = $results->first()->getFields(['name']);
 ```
 
-- **Highlighting**
+Highlighting
+============
 
 ```PHP
 $results = Husband::search('query_string', ['fields' => ['name'], 'highlight' => true])->getResults();
@@ -47,7 +49,8 @@ $results = Husband::search('query_string', ['fields' => ['name'], 'highlight' =>
 $highlights = $results->first()->getHighlights(['name']);
 ```
 
-- **Suggestions**
+Suggestions
+===========
 
 ```PHP
 $results = Husband::search('query_string', ['fields' => ['name'], 'suggest' => true])->getResults();
@@ -55,7 +58,8 @@ $results = Husband::search('query_string', ['fields' => ['name'], 'suggest' => t
 $suggestios = $results->first()->getSuggestions(['name']);
 ```
 
-- **Aggregations**
+Aggregations
+============
 
 ```PHP
 $response = Husband::search('query_string',
@@ -71,7 +75,8 @@ $results = $response->getResults();
 $aggregations = $response->getAggregations('agg_name');
 ```
 
-- **Autocomplete**
+Autocomplete
+============
 
 ```PHP
 // Autocomplete on all fields
