@@ -1,4 +1,4 @@
-The following Eloquent models will be used throughout the documentation:
+The following Eloquent models will be used as examples throughout the documentation:
 
 ```PHP
 class Husband extends Eloquent {
