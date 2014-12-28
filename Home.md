@@ -17,7 +17,7 @@ Installation
 
 Add Larasearch to your composer.json file:
 
-```"iverberk/larasearch": "0.6.*"```
+```"iverberk/larasearch": "0.7.*"```
 
 Add the service provider to your Laravel application config:
 
