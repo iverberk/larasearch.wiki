@@ -1,3 +1,6 @@
-* Home
+* Introdution
+* Usage
 * Indexing
+  * Test
+* Test
 * Searching
