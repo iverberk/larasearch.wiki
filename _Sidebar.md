@@ -8,7 +8,7 @@
   * [Scoping](https://github.com/iverberk/larasearch/wiki/Basic-searching#scoping)
   * [Highlighting](https://github.com/iverberk/larasearch/wiki/Basic-searching#highlighting)
   * [Suggestions](https://github.com/iverberk/larasearch/wiki/Basic-searching#suggestions)
-  * [Aggregation](https://github.com/iverberk/larasearch/wiki/Basic-searching#aggregation)
+  * [Aggregation](https://github.com/iverberk/larasearch/wiki/Basic-searching#aggregations)
   * [Autocomplete](https://github.com/iverberk/larasearch/wiki/Basic-searching#autocomplete)
   * [Pagination](https://github.com/iverberk/larasearch/wiki/Basic-searching#pagination)   
   * [Ordering](https://github.com/iverberk/larasearch/wiki/Basic-searching#ordering)
