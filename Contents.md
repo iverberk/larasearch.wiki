@@ -1,7 +1,7 @@
 Larasearch
 ==========
 
-Indexing documents
-Retrieving documents
-Paginations
-Ordering
+1. Indexing documents
+2. Retrieving documents
+3. Paginations
+4. Ordering
