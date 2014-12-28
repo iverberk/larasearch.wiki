@@ -34,9 +34,10 @@ class Husband extends Eloquent {
 ```
 It provides a basic transform function to convert attributes to an indexable property array. You can override this function in your model to gain full control over how the property array is built.
 
-**Indexing Configuration**
+Indexing Configuration
+======================
 
-You can specify how certain fields are analyzed by Elasticsearch during the indexing proces. This is done by declaring a public variable on your model:
+You can specify how certain fields are analysed by Elasticsearch during the indexing process. This is done by declaring a public variable on your model:
 
 ```PHP
 class Husband extends Eloquent {
@@ -68,7 +69,7 @@ Instead of the generic 'autocomplete' analyzer you can also use more specific va
   * word_middle
   * word_end
 
-The _text_ types use the keyword tokenizer and the _word_ types use the standard tokenizer.
+The _text_ types use the keyword tokeniser and the _word_ types use the standard tokeniser.
 
 - **Suggestions**
 ```PHP
