@@ -1,3 +1,3 @@
-Home
-Indexing
-Searching
+* Home
+* Indexing
+* Searching
