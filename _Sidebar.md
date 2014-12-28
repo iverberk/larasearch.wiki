@@ -5,11 +5,11 @@
   * [Defining relationships](https://github.com/iverberk/larasearch/wiki/Defining-relationships)
   * [Automatic reindexing](https://github.com/iverberk/larasearch/wiki/Automatic-reindexing)
 * [Searching](https://github.com/iverberk/larasearch/wiki/searching)
-  * Basic search
-  * Custom queries
-  * Options
-    * Pagination
-    * Aggregation
-    * Ordering
-    * Highlighting
-    * Suggestions
+  * [Basic search](https://github.com/iverberk/larasearch/wiki/Basic-searching)
+  * [Custom search](https://github.com/iverberk/larasearch/wiki/Custom-searching)
+  * [Options](https://github.com/iverberk/larasearch/wiki/Search-options)
+    * [Pagination](https://github.com/iverberk/larasearch/wiki/Search-options-paginations)
+    * [Aggregation](https://github.com/iverberk/larasearch/wiki/Search-options-aggregations)
+    * [Ordering](https://github.com/iverberk/larasearch/wiki/Search-options-ordering)
+    * [Highlighting](https://github.com/iverberk/larasearch/wiki/Search-options-highlighting)
+    * [Suggestions](https://github.com/iverberk/larasearch/wiki/Search-options-suggestions)
