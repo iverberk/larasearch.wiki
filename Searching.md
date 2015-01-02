@@ -41,13 +41,13 @@ There is also a convenience function to use an Elasticsearch query directly:
 ```PHP
 $query['query']['match']['name'] = 'Raymundo';
 
-$husband = Husband::searchQuery($query)->getResults();
+$husband = Husband::searchByQuery($query)->getResults();
 ```
 Single document search
 ======================
 You can use the following function if you just want to retrieve a document based on the Elasticsearch identifier:
 ```PHP
-Husband::searchOne('1234')->getSource();
+Husband::searchById('1234')->getSource();
 ```
 Scoping
 =======
