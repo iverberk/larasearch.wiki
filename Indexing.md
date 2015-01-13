@@ -37,12 +37,12 @@ It provides a basic transform function to convert attributes to an indexable pro
 Indexing Configuration
 ======================
 
-You can specify how certain fields are analysed by Elasticsearch during the indexing process. This is done by declaring a public variable on your model:
+You can specify how certain fields are analysed by Elasticsearch during the indexing process. This is done by declaring a public static variable on your model:
 
 ```PHP
 class Husband extends Eloquent {
 
-    public $__es_config = [
+    public static $__es_config = [
 
     ];
 
@@ -54,7 +54,7 @@ This array contains analysis settings for different fields. It is possible to sp
 ```PHP
 class Husband extends Eloquent {
 
-    public $__es_config = [
+    public static $__es_config = [
         'autocomplete' => ['field1', 'field2', 'relation.field1', 'relation.field2', ...]
     ];
 
@@ -75,7 +75,7 @@ The _text_ types use the keyword tokeniser and the _word_ types use the standard
 ```PHP
 class Husband extends Eloquent {
 
-    public $__es_config = [
+    public static $__es_config = [
         'suggest' => ['field1', 'field2', 'relation.field1', 'relation.field2', ...]
     ];
 
