@@ -9,6 +9,5 @@
   * [Highlighting](https://github.com/iverberk/larasearch/wiki/Searching#highlighting)
   * [Suggestions](https://github.com/iverberk/larasearch/wiki/Searching#suggestions)
   * [Aggregation](https://github.com/iverberk/larasearch/wiki/Searching#aggregations)
-  * [Autocomplete](https://github.com/iverberk/larasearch/wiki/Searching#autocomplete)
-  * [Pagination](https://github.com/iverberk/larasearch/wiki/Searching#pagination)   
+  * [Autocomplete](https://github.com/iverberk/larasearch/wiki/Searching#autocomplete) 
   * [Ordering](https://github.com/iverberk/larasearch/wiki/Searchingg#ordering)
