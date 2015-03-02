@@ -10,4 +10,4 @@
   * [Suggestions](https://github.com/iverberk/larasearch/wiki/Searching#suggestions)
   * [Aggregation](https://github.com/iverberk/larasearch/wiki/Searching#aggregations)
   * [Autocomplete](https://github.com/iverberk/larasearch/wiki/Searching#autocomplete) 
-  * [Ordering](https://github.com/iverberk/larasearch/wiki/Searchingg#ordering)
+  * [Ordering](https://github.com/iverberk/larasearch/wiki/Searching#ordering)
